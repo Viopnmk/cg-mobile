@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T12:19:46.636Z",
-  "updatedAtMs": 1795954786636,
-  "beijing": "2026-11-29 20:19:46",
+  "updatedAt": "2026-11-29T20:45:26.486Z",
+  "updatedAtMs": 1795985126486,
+  "beijing": "2026-11-30 04:45:26",
   "cadenceMin": 5,
   "cadenceLabel": "GitHub Actions 自动刷新（每 5 分钟）",
   "source": "coinglass",
@@ -9,30 +9,30 @@
   "symbols": {
     "ETH": {
       "ok": true,
-      "price": 1635.05,
-      "prob": 33,
+      "price": 1663.02,
+      "prob": 46,
       "status": "wait",
-      "buildMs": 1242,
+      "buildMs": 1398,
       "errors": [],
-      "beijing": "2026-11-29 20:19:41"
+      "beijing": "2026-11-30 04:45:21"
     },
     "BTC": {
       "ok": true,
-      "price": 58980,
-      "prob": 8,
+      "price": 60209.9,
+      "prob": 36,
       "status": "wait",
-      "buildMs": 1158,
+      "buildMs": 1186,
       "errors": [],
-      "beijing": "2026-11-29 20:19:43"
+      "beijing": "2026-11-30 04:45:23"
     },
     "SOL": {
       "ok": true,
-      "price": 70.44,
-      "prob": 41,
+      "price": 71.87,
+      "prob": 49,
       "status": "wait",
-      "buildMs": 1197,
+      "buildMs": 1418,
       "errors": [],
-      "beijing": "2026-11-29 20:19:45"
+      "beijing": "2026-11-30 04:45:25"
     }
   }
 }
